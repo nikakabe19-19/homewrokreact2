@@ -1,5 +1,5 @@
 import Rectangle from "../../assets/Rectangle.png";
-import Combine from "../../assets/Combine.png";
+import Combine from "../../assets/combine.png";
 import Clock from "../../assets/Clock.png";
 import Jules from "../../assets/Jules.png";
 function Main_Box() {
