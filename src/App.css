@@ -1,0 +1,174 @@
+body {
+  background-color: rgba(13, 25, 44, 1);
+  max-width: 1440px;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+}
+.main_box {
+  background-color: rgba(21, 38, 63, 1);
+
+  width: 350px;
+  height: 596px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border-radius: 20px;
+  gap: 5px;
+}
+.imgage {
+  border-radius: 10px;
+  width: 302px;
+  height: 302px;
+  position: relative;
+}
+.pos_box {
+  position: absolute;
+  width: 302px;
+  height: 302px;
+  border-radius: 10px;
+
+  top: 18%;
+}
+.imgage:hover {
+  color: rgba(0, 255, 248, 1);
+  cursor: text;
+}
+.pos_box:hover {
+  background-color: rgba(0, 255, 248, 0.5);
+  cursor: pointer;
+}
+
+.second_box {
+  width: 100%;
+  max-width: 302px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+.header {
+  max-width: 302px;
+  height: 28px;
+  width: 100%;
+  font-size: 22px;
+  color: white;
+}
+.header:hover {
+  color: rgba(0, 255, 248, 1);
+}
+.collection {
+  max-width: 302px;
+  width: 100%;
+  height: 52px;
+  font-size: 18px;
+  color: rgba(139, 172, 217, 1);
+}
+.time_box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 20px;
+  gap: 5px;
+  width: 100%;
+  max-width: 302px;
+}
+.combine_box {
+  width: 11px;
+  height: 18px;
+}
+.time {
+  width: 75px;
+  height: 20px;
+  color: rgba(0, 255, 248, 1);
+  font-size: 16px;
+}
+.days {
+  width: 73px;
+  height: 20px;
+  font-size: 16px;
+  color: white;
+}
+.time_box1 {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+.days_box {
+  display: flex;
+
+  align-items: center;
+  gap: 5px;
+}
+.div_box {
+  background-color: rgba(46, 64, 90, 1);
+  width: 100%;
+  height: 1px;
+}
+.jules_wyvern {
+  height: 33px;
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  max-width: 320px;
+}
+.creation_box {
+  width: 81px;
+  height: 20px;
+  font-size: 16px;
+  color: rgba(139, 172, 217, 1);
+}
+.wyvern {
+  width: 93px;
+  height: 20px;
+}
+.crt_box {
+  font-size: 16px;
+  color: rgba(139, 172, 217, 1);
+}
+.wvrn_box {
+  font-size: 16px;
+  color: white;
+}
+.wvrn_box:hover {
+  color: rgba(0, 255, 248, 1);
+}
+
+@media (max-width: 350px) {
+  .main_box {
+    max-width: 327px;
+    width: 100%;
+  }
+  .second_box {
+    max-width: 327px;
+    width: 100%;
+  }
+  .imgage {
+    max-width: 278px;
+    width: 100%;
+  }
+  .collection {
+    max-width: 302x;
+    font-size: 20px;
+    width: 100%;
+  }
+  .time_box {
+    max-width: 278px;
+    width: 100%;
+  }
+  .header {
+    max-width: 278px;
+    width: 100%;
+  }
+  .pos_box {
+    max-width: 278px;
+    width: 100%;
+    top: 17.6%;
+  }
+}
